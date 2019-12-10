@@ -1,4 +1,16 @@
-# Décrire son projet et ses fonctionnalités
+# Contexte
+
+Dans le cadre d'un module enseigné à l'ESIEA j'ai été ammené à devoir concervoir et développer une application mobile pour un terminal Androïd.
+
+Le projet devait incomporer les points suivants :
+* utilisation de fragments
+* appel à une API REST
+* attention au design
+* utilisation avancée de Git
+* diverses fonctionnalités au choix
+
+# Mon Projet
+
 
 # Description de ce que vous avez appris / utilisé
 
