@@ -44,10 +44,15 @@ Ce fragment est directement lié avec celui décrit précédement (API Listview 
 
 ## Picture Preview
 
+Ici, dès lors que l'on sélectionne ce fragment via le Navigation drawer, l'APN du téléphone se met en marche, nous laissant la possibilité de prendre une photo, de la reprendre si elle ne nous convient pas, ou d'annuler la prise de photo. Si une photo est prise, elle est enregistrée et affichée sur le preview du fragment (de manière plutôt compressée comme on peut le voir la sur la capture ci-dessous).
+L'idée était que l'utilisateur puisse sauvegarder des moments clefs de ses voyages, de garder un souvenir !
+
 ![photo preview](https://githubimage.000webhostapp.com/GeoInfos/photo.jpg)
 
 ## Customizable Text to speech
+
+La dernière fonctionnalité que j'ai choisi d'implémenter peut être utile pour les personnes avec des difficultés de communication, on a la possibilité d'éditer le texte à prononcer et de le faire lire par la fonction de synthèse vocale d'Androïd.
+
 ![text to speech](https://githubimage.000webhostapp.com/GeoInfos/text_to_speech.jpg)
 
-
-# Description de ce que vous avez appris / utilisé
+# Apprentissages
