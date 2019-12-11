@@ -56,3 +56,18 @@ La dernière fonctionnalité que j'ai choisi d'implémenter peut être utile pou
 ![text to speech](https://githubimage.000webhostapp.com/GeoInfos/text_to_speech.jpg)
 
 # Apprentissages
+
+Etant partis en semestre à l'étranger l'an passé, je n'ai pas suivi le module de programmation mobile de l'an passé.
+Aborder ce projet fut donc quelque chose de totalement nouveau, d'un point de vu environnement de travail, langage, architecture...
+
+De manière assez naturelle je dirais que l'ensemble des fonctionnalités que j'ai pu implémenter ici ont étés de grandes découvertes :
+
+* Appel à une API Rest
+* Utilisation de l'API Google Map et affichage de celle ci sur un mobile
+* Architecture à base de Fragments
+* Environnement de travail Androïd Studio
+* Utilisation de la caméra d'un smartphone
+* Manipulation de Données
+* Utilisation de la synthèse vocale d'Androïd
+* Quelques notions de UI (Material Design)
+* Maitrise avancée de Git
