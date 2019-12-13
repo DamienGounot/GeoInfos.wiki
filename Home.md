@@ -13,6 +13,10 @@ Le projet devait incomporer les points suivants :
 
 Bien que les projets soient libres et qu'il aurait été tout a fait possible d'incorporer des fonctionnalités n'ayant aucun liens les unes des autres, j'ai choisit de rester autour du thème du voyage, et de développer une application en gardant ce thème à l'esprit pour justifier les fonctionnalités implémentés.
 
+## Network
+
+![network](https://githubimage.000webhostapp.com/GeoInfos/network.png)
+
 # Mon Application
 
 Dans cette partie je vais vous expliquer brièvement les différentes fonctionnalités de mon application, ainsi qu'une petite User Story afin de justifier son développement (en lien avec le thème du voyage)
